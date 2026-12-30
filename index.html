@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>С Новым годом, Ариша</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="orbs" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <section class="intro" id="intro">
+    <div class="intro-frame" aria-hidden="true"></div>
+    <!-- можно заменить -->
+    <p class="kicker">письмо для тебя</p>
+
+    <div class="envelope" id="envelope">
+      <div class="envelope-letter"><span>Ариша</span></div>
+      <div class="envelope-body"></div>
+      <div class="envelope-flap"></div>
+      <div class="wax">❤</div>
+      <p class="envelope-name">Ариша</p>
+    </div>
+
+    <p class="intro-year">2027</p>
+    <!-- можно заменить -->
+    <h1 class="intro-title">С Новым годом</h1>
+    <p class="intro-sub">открой, это для тебя</p>
+    <button class="btn" id="openBtn" type="button">Открыть</button>
+  </section>
+
+  <main class="page" id="page" hidden>
+    <nav class="dots" id="dots" aria-label="Разделы">
+      <a href="#hero" class="is-active"></a>
+      <a href="#letter"></a>
+      <a href="#photos"></a>
+      <a href="#wishes"></a>
+      <a href="#finale"></a>
+    </nav>
+
+    <header class="hero" id="hero">
+      <div class="hero-bg" style="background-image: url('images/hero-fireworks.jpg')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="kicker">2027</p>
+        <!-- можно заменить -->
+        <h2 class="hero-title">С Новым годом,<br /><span>Ариша</span></h2>
+        <p class="hero-lead">Улыбнись, вкусность</p>
+
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div><strong id="cdDays">00</strong><span>дней</span></div>
+          <div><strong id="cdHours">00</strong><span>часов</span></div>
+          <div><strong id="cdMins">00</strong><span>минут</span></div>
+          <div><strong id="cdSecs">00</strong><span>секунд</span></div>
+        </div>
+
+        <a class="scroll-hint" href="#letter">листай дальше</a>
+      </div>
+    </header>
+
+    <section class="section" id="letter">
+      <!-- можно заменить -->
+      <p class="kicker">письмо</p>
+      <h3 class="section-title">Для самой любимой</h3>
+
+      <article class="letter-card reveal">
+        <div class="letter-top">
+          <p class="letter-date">31 декабря</p>
+          <span class="letter-seal">❤</span>
+        </div>
+
+        <p class="letter-hello">Ариша, любимая,</p>
+        <p>В эту новогоднюю ночь я хочу быть искренним настолько, насколько могу: ты – лучшее, что случилось со мной. Каждый момент с тобой всегда особенный, ты знаешь, как я рад каждый раз когда мы проводим время вместе и болтаем, играем, смотрим что-то.</p>
+        <p>Спасибо за твою любовь, поддержку, да просто за то, что ты есть. Я очень хочу встречать с тобой не только Новый год, а каждое утро вместе, рядом.</p>
+        <p>Пусть 2027 год будет для тебя лучшим: пусть сбываются все твои желания, пусть все твои цели будут достигнуты без сложностей, пусть твои прекрасные глазки светятся от счастья каждый день. Я помню твои слова про обещания, но, в новом году я покажу тебе всё на деле. Я обещаю быть рядом с тобой всегда – когда ты радуешься, когда тебе грустно, когда ты хочешь молчать, когда весь мир тебе противен.</p>
+        <p class="letter-sign">С Новым годом, моя Ариша.<br />Люблю тебя бесконечно сильно.</p>
+      </article>
+    </section>
+
+    <section class="section" id="photos">
+      <!-- можно заменить -->
+      <p class="kicker">моменты</p>
+      <h3 class="section-title">То, что хочется сохранить</h3>
+      <p class="section-note">Нажми на фото, чтобы открыть его крупно.</p>
+
+      <figure class="feature-shot reveal">
+        <div class="shot-blur" style="background-image: url('images/arisha-1.jpg')"></div>
+        <img src="images/arisha-1.jpg" alt="Stunning" />
+        <figcaption>
+          <span>01</span>
+          Stunning
+        </figcaption>
+      </figure>
+
+      <div class="memory-wall">
+        <figure class="memory reveal" style="--tilt: -3deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-1.jpg')"></div>
+          <img src="images/arisha-1.jpg" alt="Stunning" />
+          <figcaption>Stunning</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt: 2.5deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-2.png')"></div>
+          <img src="images/arisha-2.png" alt="Silly" />
+          <figcaption>Silly</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt: -2deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-3.png')"></div>
+          <img src="images/arisha-3.png" alt="Cute" />
+          <figcaption>Cute</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt: 3deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-4.jpg')"></div>
+          <img src="images/arisha-4.jpg" alt="Fashion" />
+          <figcaption>Fashion</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt: -2.5deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-5.png')"></div>
+          <img src="images/arisha-5.png" alt="Pretending to be clever" />
+          <figcaption>Pretending to be clever</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt: 2deg">
+          <div class="shot-blur" style="background-image: url('images/arisha-6.png')"></div>
+          <img src="images/arisha-6.png" alt="HOT" />
+          <figcaption>HOT</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="wishes">
+      <!-- можно заменить -->
+      <p class="kicker">желания</p>
+      <h3 class="section-title">Что я загадываю для тебя</h3>
+
+      <div class="wishes">
+        <article class="wish wish-hero reveal">
+          <b>01</b>
+          <span>01</span>
+          <h4>Счастье</h4>
+          <p>Пусть в новом году у тебя будет много поводов улыбаться просто так. Пусть радость будет у тебя в каждом дне, я же с тобой каждый день</p>
+        </article>
+
+        <article class="wish reveal">
+          <b>02</b>
+          <span>02</span>
+          <h4>Мечты</h4>
+          <p>Пусть все твои мечты сбываются. На прошлый Новый год меня же загадала?)</p>
+        </article>
+
+        <article class="wish reveal">
+          <b>03</b>
+          <span>03</span>
+          <h4>Тепло</h4>
+          <p>Пусть люди, что тебя окружают, что ты видишь каждый день, относятся к тебе с теплом и не приносят дискомфорта и поводов грустить.</p>
+        </article>
+
+        <article class="wish wish-wide reveal">
+          <b>04</b>
+          <span>04</span>
+          <h4>Мы</h4>
+          <p>Пусть у нас все будет еще лучше, чем сейчас. Больше времени в месте, меньше проблем и плохих мыслей, грустности и всякого такого. Мы же лучшие с тобой, фак)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section finale" id="finale">
+      <div class="finale-card reveal">
+        <!-- можно заменить -->
+        <p class="kicker">напоследок</p>
+        <h3>Ариша, ты моё единственное желание, загаданное на прошлый Новый год. </h3>
+        <p>С Новым годом, любимая. Пусть 2027-й будет нашим.</p>
+        <button class="btn" id="againBtn" type="button">Спасибо тебе за этот год.</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Закрыть">×</button>
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxCap"></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
